@@ -1,5 +1,3 @@
-# Pokemon GO Plus+ Mod Docs
-
 - [Pokemon GO Plus+ Mod Docs](#pokemon-go-plus-mod-docs)
   - [Doing the mod FAQ](#doing-the-mod-faq)
     - [Who designed this mod?](#who-designed-this-mod)
@@ -19,21 +17,21 @@
     - [My Plus+ isn't throwing great/ultra balls!?!](#my-plus-isnt-throwing-greatultra-balls)
     - [How do I track my sleep!?!](#how-do-i-track-my-sleep)
 
-## Doing the mod FAQ
+# Doing the mod FAQ
 
-### Who designed this mod?
+## Who designed this mod?
 
 I am hard pressed to find the originator of the mod as it has been posted on Reddit and youtube several times. I claim no invention here, just attempting to put together a nice document for the community to find and collaborate on.
 
-### What does the mod do?
+## What does the mod do?
 
 The mod is intended to make the Pokemon Go Plus+ more useful and less annoying. The mod removed the vibration function permanently and allows for auto catching with great, or ultra, balls instead of only normal pokeballs. If the mod is implemented in the way described in this guide it will also make the speaker much quieter than on an an un-modded device.
 
-### How difficult is the mod?
+## How difficult is the mod?
 
 The mod is relatively easy to execute, with some level of comfort using a soldering iron required.
 
-### What does the mod require?
+## What does the mod require?
 
 1. A small P0 screwdriver
 2. A soldering iron that is appropriate for small electronics
@@ -47,9 +45,9 @@ The mod is relatively easy to execute, with some level of comfort using a solder
    - You can find other methods of securing the switch but this was easy for me
 7. A multimeter with a continuity setting to confirmation or troubleshooting (optional)
 
-## Do the mod
+# Do the mod
 
-### Prep notes
+## Prep notes
 
 - There are three types of screws in the device
   - The black external screws
@@ -57,7 +55,7 @@ The mod is relatively easy to execute, with some level of comfort using a solder
   - The silver machine screws that secure the boards to the shells
 - Now is a good time to cut, strip, and tin the wires you will be using
 
-### Disassembly
+## Disassembly
 
 1. Unscrew the two small black screws at the bottom of the Plus+
 2. Use a plastic pry tool to pry front of the device loose
@@ -78,7 +76,7 @@ The mod is relatively easy to execute, with some level of comfort using a solder
 10. Remove the button board from the face shell
 11. Flip both boards over so the component side, that was previously hidden, is facing you
 
-### Soldering
+## Soldering
 
 1. De-solder the vibration motor from the main board
    - Note which pad is connected to the Red wire, and which is connected to the Black
@@ -98,7 +96,7 @@ The mod is relatively easy to execute, with some level of comfort using a solder
 8. Once the wire are all soldered properly you should be good to start reassembly
    - Now is a good time to bust out a multimeter and make sure you have continuity between the legs and the pads
 
-### Re-Assembly
+## Re-Assembly
 
 1. Start by screwing the button board back into the face shell
    - The board is keyed and only can go back in one way
@@ -127,7 +125,7 @@ The mod is relatively easy to execute, with some level of comfort using a solder
 12. Starting with the tab where factor wires meet leave the button housing, clip the tab into it's seat and the front case should clip into the main body
 13. Screw the black external screws back into the bottom where the USB-C connector is
 
-### Testing
+## Testing
 
 If the switch was installed as described; When the slider is near the USB-C port the mod is off, and when the slider is away from the USB-C port, the mod is on
 
@@ -143,19 +141,19 @@ If the switch was installed as described; When the slider is near the USB-C port
    2. The light should automatically go to the white catching cycle
 6. Congratulations your mod has been installed and is working correctly
 
-## Using the mod FAQ
+# Using the mod FAQ
 
-### How the heck do I use this thing?!?
+## How the heck do I use this thing?!?
 
 Generally in the GO settings for the Plus+ you want to disable pokemon auto catching and auto pokestop spinning when the mod is ON (away from the charge port) this will let the mod do the most work for you and give you the most selection over which balls you are using. I also highly recommend turning quick connect on to make your life a little easier.
 
-### My Plus+ isn't charging?!?
+## My Plus+ isn't charging!?!
 
 Unfortunately this is normal and has nothing to do with the mod. You can use a small object to tap the reset button on the rear of the device and usually this gets things working properly again.
 
 If you need to factory reset the device you can hold the small top button then hold the rear reset button for ~15 seconds and release. You will need to re-pair your plus+ after this factor reset and any unsynced sleep data saved on the device will be lost.
 
-### My Plus+ is freaking out?!?
+## My Plus+ is freaking out!?!
 
 If you are getting erratic lights, or similar, on your Plus+ it likely means your Plus+ disconnected from GO with the mod switch ON and stuff got weird. This is completely normal, you should be able to just re-connect the Plus+ to GO if you have quick connect enabled. If you are having issues still, or you do not have quick connect enabled:  
 1. Turn the mod switch OFF
@@ -164,13 +162,13 @@ If you are getting erratic lights, or similar, on your Plus+ it likely means you
 4. Re-connect in the GO app
 5. Then turn the mod switch back ON if you so desire
 
-### My Plus+ isn't throwing great/ultra balls?!?
+## My Plus+ isn't throwing great/ultra balls!?!
 
 1. Make sure your mod switch is ON (away from the charge port)
 2. Make sure and disable auto catching pokemon in the settings when you want to use great or ultra balls
    - When auto-catching pokemon is enabled the mod isn't catching pokemon at all, that's just the normal function
 
-### How do I track my sleep?!?
+## How do I track my sleep!?!
 
 1. Make sure the Plus+ is not currently connected to GO
 2. Make sure the mod is OFF (toward the charge port)

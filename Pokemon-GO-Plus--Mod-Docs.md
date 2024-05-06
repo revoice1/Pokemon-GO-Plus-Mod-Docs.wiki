@@ -9,7 +9,7 @@
   - [Soldering](#soldering)
   - [Re-Assembly](#re-assembly)
   - [Testing](#testing)
-- [Using the mod FAQ](#using-the-mod-faq)
+- [Usage FAQ](#usage-faq)
   - [How the heck do I use this thing?!?](#how-the-heck-do-i-use-this-thing)
   - [My Plus+ isn't charging!?!](#my-plus-isnt-charging)
   - [My Plus+ is freaking out!?!](#my-plus-is-freaking-out)
@@ -140,7 +140,7 @@ If the switch was installed as described; When the slider is near the USB-C port
    2. The light should automatically go to the white catching cycle
 6. Congratulations your mod has been installed and is working correctly
 
-# Using the mod FAQ
+# Usage FAQ
 
 ## How the heck do I use this thing?!?
 

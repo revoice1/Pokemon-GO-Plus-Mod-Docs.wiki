@@ -11,10 +11,11 @@
   - [Testing](#testing)
 - [Usage FAQ](#usage-faq)
   - [How the heck do I use this thing?!?](#how-the-heck-do-i-use-this-thing)
-  - [My Plus+ isn't charging!?!](#my-plus-isnt-charging)
-  - [My Plus+ is freaking out!?!](#my-plus-is-freaking-out)
-  - [My Plus+ isn't throwing great/ultra balls!?!](#my-plus-isnt-throwing-greatultra-balls)
-  - [How do I track my sleep!?!](#how-do-i-track-my-sleep)
+  - [My Plus+ isn't charging?!?](#my-plus-isnt-charging)
+  - [My Plus+ doesn't catch, only blinks red three times?!?](#my-plus-doesnt-catch-only-blinks-red-three-times)
+  - [My Plus+ is freaking out?!?](#my-plus-is-freaking-out)
+  - [My Plus+ isn't throwing great/ultra balls?!?](#my-plus-isnt-throwing-greatultra-balls)
+  - [How do I track my sleep?!?](#how-do-i-track-my-sleep)
 
 # Mod FAQ
 
@@ -149,30 +150,34 @@ If the switch was installed as described; When the slider is near the USB-C port
 
 ## How the heck do I use this thing?!?
 
-Generally in the GO settings for the Plus+ you want to disable pokemon auto catching and auto pokestop spinning when the mod is ON (away from the charge port) this will let the mod do the most work for you and give you the most selection over which balls you are using. I also highly recommend turning quick connect on to make your life a little easier.
+Generally in the GO settings for the Plus+ you want to disable pokemon auto catching and auto pokestop spinning when the mod is ON (away from the charge port) this will let the mod do the most work for you and give you the most selection over which balls you are using. I also highly recommend turning quick reconnect on to make your life a little easier.
 
-## My Plus+ isn't charging!?!
+## My Plus+ isn't charging?!?
 
 Unfortunately this is normal and has nothing to do with the mod. You can use a small object to tap the reset button on the rear of the device and usually this gets things working properly again.
 
 If you need to factory reset the device you can hold the small top button then hold the rear reset button for ~15 seconds and release. You will need to re-pair your plus+ after this factor reset and any unsynced sleep data saved on the device will be lost.
 
-## My Plus+ is freaking out!?!
+## My Plus+ doesn't catch, only blinks red three times?!?
 
-If you are getting erratic lights, or similar, on your Plus+ it likely means your Plus+ disconnected from GO with the mod switch ON and stuff got weird. This is completely normal, you should be able to just re-connect the Plus+ to GO if you have quick connect enabled. If you are having issues still, or you do not have quick connect enabled:  
+This is normal when you are out of the chosen ball type. Go into the settings and change the ball selected for the plus+, or get more balls, and it should go back to normal.
+
+## My Plus+ is freaking out?!?
+
+If you are getting erratic lights, or similar, on your Plus+ it likely means your Plus+ disconnected from GO with the mod switch ON and stuff got weird. This is completely normal, you should be able to just re-connect the Plus+ to GO if you have quick reconnect enabled. If you are having issues still, or you do not have quick reconnect enabled:  
 1. Turn the mod switch OFF
 2. Hold the main button until it stops what it is doing
 3. Tap the main button and it should be blinking white
 4. Re-connect in the GO app
 5. Then turn the mod switch back ON if you so desire
 
-## My Plus+ isn't throwing great/ultra balls!?!
+## My Plus+ isn't throwing great/ultra balls?!?
 
 1. Make sure your mod switch is ON (away from the charge port)
 2. Make sure and disable auto catching pokemon in the settings when you want to use great or ultra balls
    - When auto-catching pokemon is enabled the mod isn't catching pokemon at all, that's just the normal function
 
-## How do I track my sleep!?!
+## How do I track my sleep?!?
 
 1. Make sure the Plus+ is not currently connected to GO
 2. Make sure the mod is OFF (toward the charge port)

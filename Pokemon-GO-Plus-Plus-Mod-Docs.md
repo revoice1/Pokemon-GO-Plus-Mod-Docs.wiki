@@ -165,7 +165,7 @@ This is normal when you are out of the chosen ball type. Go into the settings an
 ## My Plus+ is freaking out?!?
 
 If you are getting erratic lights, or similar, on your Plus+ it likely means your Plus+ disconnected from GO with the mod switch ON and stuff got weird. This is completely normal, you should be able to just re-connect the Plus+ to GO if you have quick reconnect enabled. If you are having issues still, or you do not have quick reconnect enabled:  
-1. Turn the mod switch OFF
+1. Turn the mod switch OFF (switch toward the charging port)
 2. Hold the main button until it stops what it is doing
 3. Tap the main button and it should be blinking white
 4. Re-connect in the GO app
@@ -173,7 +173,7 @@ If you are getting erratic lights, or similar, on your Plus+ it likely means you
 
 ## My Plus+ isn't throwing great/ultra balls?!?
 
-1. Make sure your mod switch is ON (away from the charge port)
+1. Make sure your mod switch is ON (switch away from the charge port)
 2. Make sure and disable auto catching pokemon in the settings when you want to use great or ultra balls
    - When auto-catching pokemon is enabled the mod isn't catching pokemon at all, that's just the normal function
 

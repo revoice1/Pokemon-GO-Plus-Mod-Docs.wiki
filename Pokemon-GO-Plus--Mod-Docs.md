@@ -22,6 +22,11 @@
 
 I am hard pressed to find the originator of the mod as it has been posted on Reddit and youtube several times. I claim no invention here, just attempting to put together a nice document for the community to find and collaborate on.
 
+Reddit posts:
+https://www.reddit.com/r/TheSilphRoad/comments/1589bd4/modded_the_new_go_plus_to_autothrow_greatballs/#lightbox
+https://www.reddit.com/r/pokemon/comments/1auvp73/i_perfected_my_mod_for_the_pokemon_go_plus/
+https://www.reddit.com/r/PokemonGoPlusPlus/comments/15ac2lo/modifying_pok%C3%A9mon_go_plus_video_tutorial/
+
 ## What does the mod do?
 
 The mod is intended to make the Pokemon Go Plus+ more useful and less annoying. The mod removed the vibration function permanently and allows for auto catching with great, or ultra, balls instead of only normal pokeballs. If the mod is implemented in the way described in this guide it will also make the speaker much quieter than on an an un-modded device.

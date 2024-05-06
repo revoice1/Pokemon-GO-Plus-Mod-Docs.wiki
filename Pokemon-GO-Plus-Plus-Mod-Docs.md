@@ -24,9 +24,9 @@
 I am hard pressed to find the originator of the mod as it has been posted on Reddit and youtube several times. I claim no invention here, just attempting to put together a nice document for the community to find and collaborate on.
 
 Reddit posts:
-https://www.reddit.com/r/TheSilphRoad/comments/1589bd4/modded_the_new_go_plus_to_autothrow_greatballs/
-https://www.reddit.com/r/pokemon/comments/1auvp73/i_perfected_my_mod_for_the_pokemon_go_plus/
-https://www.reddit.com/r/PokemonGoPlusPlus/comments/15ac2lo/modifying_pok%C3%A9mon_go_plus_video_tutorial/
+<https://www.reddit.com/r/TheSilphRoad/comments/1589bd4/modded_the_new_go_plus_to_autothrow_greatballs/>
+<https://www.reddit.com/r/pokemon/comments/1auvp73/i_perfected_my_mod_for_the_pokemon_go_plus/>
+<https://www.reddit.com/r/PokemonGoPlusPlus/comments/15ac2lo/modifying_pok%C3%A9mon_go_plus_video_tutorial/>
 
 ## What does the mod do?
 
@@ -86,19 +86,19 @@ The mod is relatively easy to execute, with some level of comfort using a solder
 1. De-solder the vibration motor from the main board
    - Note which pad is connected to the Red wire, and which is connected to the Black
    - Red should be more towards the middle of the board
-   - Black should be more towards the edge 
+   - Black should be more towards the edge
 2. Solder the three wires to the legs of the micro switch, one wire to each leg
    - I found gently splaying out the left and right legs, away from the center, was helpful here and didn't cause any issues down the road
-4. For the next steps you want the wires to go across the board from where the vibration motor was and the switch should end up near the speaker, as the switch is going to go through the speaker hole
-   1. Crappy diagram:
+3. For the next steps you want the wires to go across the board from where the vibration motor was and the switch should end up near the speaker, as the switch is going to go through the speaker hole
+   - Crappy diagram:
    ![bad diagramn](https://github.com/revoice1/Pokemon-GO-Plus-Mod-Docs/assets/41972431/9832bb7b-64a7-40a6-9187-e5f74aefe3e8)
-5. Solder the wire connected to the middle switch leg to the pad where the black wire was on the vibration motor
+4. Solder the wire connected to the middle switch leg to the pad where the black wire was on the vibration motor
    - See crappy diagram black wire
-6. Solder the wire connected to the left switch leg to the pad where the red wire was on the vibration motor
+5. Solder the wire connected to the left switch leg to the pad where the red wire was on the vibration motor
    - See crappy diagram red wire
-7. Solder the wire connected to the right switch leg to the test pad on the button board, kind of off by itself
+6. Solder the wire connected to the right switch leg to the test pad on the button board, kind of off by itself
    - See crappy diagram blue wire
-8. Once the wire are all soldered properly you should be good to start reassembly
+7. Once the wire are all soldered properly you should be good to start reassembly
    - Now is a good time to bust out a multimeter and make sure you have continuity between the legs and the pads
 
 ## Re-Assembly
@@ -108,13 +108,13 @@ The mod is relatively easy to execute, with some level of comfort using a solder
    - Make sure the new wire takes a similar path as the factory wires
    - If you wish you can add some tape over the LEDs at this point if you don't want them or if you want to diffuse them further with clear tape
 2. Take the main body and use your screw driver, or something small to push the fabric speaker mesh that lines the speaker hole (near the USB-C hold) into the main body and remove it
-   - There is some adhesive in place that can make this tricky, but you can do it! 
-3. Place the main board back into the main body, with the new wires running under the board and the switch coming out the opposite end of the board from where it was soldered, near where the speaker is. 
+   - There is some adhesive in place that can make this tricky, but you can do it!
+3. Place the main board back into the main body, with the new wires running under the board and the switch coming out the opposite end of the board from where it was soldered, near where the speaker is.
    - There are key posts that can help with locating here, and a notch near the seat for the vibration motor to align to
    - Make sure the rubber dome is properly seated in it's place on the inside rear of the main body before putting the main board back in
-4.  Screw the main board back into place
-5.  Seat and screw the USB-C daughter board back into place
-6.  Disconnect the speaker from the plastic acoustic chamber
+4. Screw the main board back into place
+5. Seat and screw the USB-C daughter board back into place
+6. Disconnect the speaker from the plastic acoustic chamber
     - The metal+thing plastic speaker should relatively easily separate from the harder plastic acoustic chamber
     - This chamber simply help amplify the sound, but also takes up the space we need for the switch
 7. Place the speaker, driver down, onto the inside bottom of the main bod
@@ -165,6 +165,7 @@ This is normal when you are out of the chosen ball type. Go into the settings an
 ## My Plus+ is freaking out?!?
 
 If you are getting erratic lights, or similar, on your Plus+ it likely means your Plus+ disconnected from GO with the mod switch ON and stuff got weird. This is completely normal, you should be able to just re-connect the Plus+ to GO if you have quick reconnect enabled. If you are having issues still, or you do not have quick reconnect enabled:  
+
 1. Turn the mod switch OFF (switch toward the charging port)
 2. Hold the main button until it stops what it is doing
 3. Tap the main button and it should be blinking white
@@ -190,4 +191,4 @@ If you are getting erratic lights, or similar, on your Plus+ it likely means you
 6. Go to sleep ...zzzzzz
 7. When you wake up hold the main button again and it should flash party lights, indicating that you successfully recorded sleep data
 8. Next time you connect the Plus+ in GO you should receive sleep tracking credit and receive rewards at the time indicated in your settings
-   - if you left the device on a table or something static generally you will only get about 4 hours of credit. If you place on your mattress you can get your full sleep credit. It know when you are trying to cheat :) 
+   - if you left the device on a table or something static generally you will only get about 4 hours of credit. If you place on your mattress you can get your full sleep credit. It know when you are trying to cheat :)

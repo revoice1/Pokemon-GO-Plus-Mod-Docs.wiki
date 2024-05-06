@@ -1,23 +1,22 @@
-- [Pokemon GO Plus+ Mod Docs](#pokemon-go-plus-mod-docs)
-  - [Doing the mod FAQ](#doing-the-mod-faq)
-    - [Who designed this mod?](#who-designed-this-mod)
-    - [What does the mod do?](#what-does-the-mod-do)
-    - [How difficult is the mod?](#how-difficult-is-the-mod)
-    - [What does the mod require?](#what-does-the-mod-require)
-  - [Do the mod](#do-the-mod)
-    - [Prep notes](#prep-notes)
-    - [Disassembly](#disassembly)
-    - [Soldering](#soldering)
-    - [Re-Assembly](#re-assembly)
-    - [Testing](#testing)
-  - [Using the mod FAQ](#using-the-mod-faq)
-    - [How the heck do I use this thing?!?](#how-the-heck-do-i-use-this-thing)
-    - [My Plus+ isn't charging!?!](#my-plus-isnt-charging)
-    - [My Plus+ is freaking out!?!](#my-plus-is-freaking-out)
-    - [My Plus+ isn't throwing great/ultra balls!?!](#my-plus-isnt-throwing-greatultra-balls)
-    - [How do I track my sleep!?!](#how-do-i-track-my-sleep)
+- [Doing the mod FAQ](#doing-the-mod-faq)
+  - [Who designed this mod?](#who-designed-this-mod)
+  - [What does the mod do?](#what-does-the-mod-do)
+  - [How difficult is the mod?](#how-difficult-is-the-mod)
+  - [What does the mod require?](#what-does-the-mod-require)
+- [Do the mod](#do-the-mod)
+  - [Prep notes](#prep-notes)
+  - [Disassembly](#disassembly)
+  - [Soldering](#soldering)
+  - [Re-Assembly](#re-assembly)
+  - [Testing](#testing)
+- [Using the mod FAQ](#using-the-mod-faq)
+  - [How the heck do I use this thing?!?](#how-the-heck-do-i-use-this-thing)
+  - [My Plus+ isn't charging!?!](#my-plus-isnt-charging)
+  - [My Plus+ is freaking out!?!](#my-plus-is-freaking-out)
+  - [My Plus+ isn't throwing great/ultra balls!?!](#my-plus-isnt-throwing-greatultra-balls)
+  - [How do I track my sleep!?!](#how-do-i-track-my-sleep)
 
-# Doing the mod FAQ
+# Mod FAQ
 
 ## Who designed this mod?
 
@@ -45,7 +44,7 @@ The mod is relatively easy to execute, with some level of comfort using a solder
    - You can find other methods of securing the switch but this was easy for me
 7. A multimeter with a continuity setting to confirmation or troubleshooting (optional)
 
-# Do the mod
+# Mod instructions
 
 ## Prep notes
 
